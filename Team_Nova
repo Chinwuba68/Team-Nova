@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Team Nova / Consortium AEGIS (Pokémon Gen 10)</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #222;
+    margin: 0;
+    padding: 0;
+  }
+  #content {
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  h1, h2, h3 {
+    color: #333;
+  }
+  .infobox {
+    float: right;
+    width: 300px;
+    border: 1px solid #aaa;
+    background: #f9f9f9;
+    padding: 8px;
+    font-size: 14px;
+  }
+  .infobox th {
+    background: #ddd;
+    padding: 4px;
+    text-align: left;
+    font-weight: bold;
+  }
+  .infobox td {
+    padding: 4px;
+  }
+  .section {
+    margin-top: 30px;
+  }
+  .clear {
+    clear: both;
+  }
+  .wikilink {
+    color: #0645ad;
+    text-decoration: none;
+  }
+  .wikilink:hover {
+    text-decoration: underline;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+  table, th, td {
+    border: 1px solid #aaa;
+    padding: 6px;
+    font-size: 14px;
+  }
+  blockquote {
+    border-left: 3px solid #ccc;
+    margin-left: 0;
+    padding-left: 10px;
+    color: #555;
+  }
+</style>
+</head>
+<body>
+<div id="content">
+
+<h1>Team Nova / Consortium AEGIS</h1>
+
+<div class="infobox">
+  <table>
+    <tr><th colspan="2">Consortium AEGIS</th></tr>
+    <tr><td><strong>AKA</strong></td><td>Team Nova</td></tr>
+    <tr><td><strong>Appears in</strong></td><td>Pokémon Generation 10</td></tr>
+    <tr><td><strong>Status</strong></td><td>Defeated</td></tr>
+    <tr><td><strong>Leader(s)</strong></td><td>Augustus Vale, Helena Vale</td></tr>
+    <tr><td><strong>Chief Researcher</strong></td><td>Dr. Sylas Gale</td></tr>
+    <tr><td><strong>Domains</strong></td><td>Land, Atmosphere, Oceans, Biospheres</td></tr>
+  </table>
+</div>
+
+<div class="section">
+<h2>Overview</h2>
+<p>
+Team Nova, officially operating publicly as <strong>Consortium AEGIS</strong>, is the primary villainous organization in the Generation 10 Pokémon games. Unlike traditional villain teams, it presents itself as an environmental engineering syndicate with legal authority, wide funding, and public trust. Team Nova's core belief is:
+</p>
+<blockquote>"Nature is unstable. Stability must be engineered."</blockquote>
+<p>
+The group appears benevolent at first, but its efforts to regulate nature escalate into catastrophic overreach involving legendary forces.
+</p>
+</div>
+
+<div class="section">
+<h2>History</h2>
+<p>
+Consortium AEGIS was founded by <strong>Augustus Vale</strong>, a former Hoenn resident traumatized by the environmental disasters of the <em>Omega Ruby / Alpha Sapphire</em> crisis. After losing his son and home, Vale dedicated his life to controlling natural volatility. Over a decade, he developed AEGIS and relocated to the Gen 10 region — known for unique and historically accepted environmental volatility.
+</p>
+</div>
+
+<div class="section">
+<h2>Goals</h2>
+<p>
+Team Nova seeks to remove natural unpredictability by binding and controlling powerful forces of nature. It frames its actions as necessary for public safety but ultimately provokes ecological collapse by attempting to master planetary regulators.
+</p>
+</div>
+
+<div class="section">
+<h2>Organization</h2>
+<p>
+Team Nova is structured like a corporate hierarchy with public leaders, a chief researcher, and domain-specific administrators:
+</p>
+
+<table>
+<tr><th>Role</th><th>Name</th><th>Domain</th></tr>
+<tr><td>Founder & Chairman</td><td>Augustus Vale</td><td>Overall</td></tr>
+<tr><td>Public Leader</td><td>Helena Vale</td><td>Overall</td></tr>
+<tr><td>Chief Researcher</td><td>Dr. Sylas Gale</td><td>Technology</td></tr>
+<tr><td>Admin I</td><td>Marrow</td><td>Land / Infrastructure</td></tr>
+<tr><td>Admin II</td><td>Cirrus</td><td>Atmosphere / Wind</td></tr>
+<tr><td>Admin III</td><td>Pelagos</td><td>Oceans / Waterways</td></tr>
+<tr><td>Admin IV</td><td>Verdex</td><td>Biospheres / Ecosystems</td></tr>
+</table>
+</div>
+
+<div class="section">
+<h2>Appearances</h2>
+
+<h3>Generation 10 Main Story</h3>
+
+<p>
+Team Nova first appears conducting environmental surveys. The player engages in early battles framed as “policy enforcement.” As their presence grows, bizarre environmental changes occur. Battles with the Admins foreshadow the later revelation that ancient forces of nature and powerful legendaries regulate the world’s systems.
+</p>
+
+<h4>Incidents Arc</h4>
+<p>
+Initial encounters involve polite AEGIS grunts and a tutorial battle where the player’s Pokémon is temporarily confiscated under safety pretexts.
+</p>
+
+<h4>Expansion Phase</h4>
+<p>
+Outposts spread and environmental anomalies worsen. The player faces Admins Marrow, Cirrus, and Pelagos in region-wide encounters reflecting terrain, weather, and ocean control.
+</p>
+
+<h4>Midpoint Revelation</h4>
+<p>
+Research unveiled by Dr. Sylas Gale explains that ancient Pokémon regulate planetary balance. AEGIS plans to bind them permanently.
+</p>
+
+<h4>Dominion Arc</h4>
+<p>
+Ecological collapse occurs due to over-regulation. The player battles Verdex, then confronts Chairman Vale who reveals that the box legendaries are failsafes, not tools for human command.
+</p>
+
+<h4>Climax</h4>
+<p>
+Team Nova activates the box legendaries. During the final dungeon, the player battles a version-specific legendary while its counterpart causes widespread havoc. Helena Vale challenges the player with a team built around environmental stabilization but is defeated, marking AEGIS’s public collapse.
+</p>
+
+</div>
+
+<div class="section">
+<h2>Battle Strategy</h2>
+<p>
+Team Nova Admins’ battle teams emphasize environmental themes:
+<ul>
+  <li><strong>Marrow</strong> uses terrain hazards and heavy defensive Pokémon.</li>
+  <li><strong>Cirrus</strong> focuses on weather manipulation and speed control.</li>
+  <li><strong>Pelagos</strong> employs water synergy, stall tactics, and status effects.</li>
+  <li><strong>Verdex</strong> manipulates field conditions and gradual pressure.</li>
+</ul>
+</p>
+</div>
+
+<div class="section">
+<h2>Philosophy and Themes</h2>
+<p>
+Team Nova explores the ethics of environmental intervention, contrasting traditional Pokémon lore about coexisting with nature. Instead, Team Nova believes that unregulated natural systems are unacceptable in a modern world — a stance that becomes the core moral conflict of the Gen 10 narrative.
+</p>
+</div>
+
+<div class="clear"></div>
+</div>
+</body>
+</html>
